@@ -1,0 +1,42 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #0a0f1c;
+color: white;
+}
+
+.hero {
+height: 100vh;
+background: url('assets/hero-city.jpg') center/cover no-repeat;
+display: flex;
+align-items: center;
+padding-left: 8%;
+}
+
+.hero-content h1 {
+font-size: 60px;
+font-family: serif;
+}
+
+.gold-line {
+width: 80px;
+height: 2px;
+background: gold;
+margin: 20px 0;
+}
+
+.cta {
+border: 1px solid gold;
+padding: 12px 24px;
+text-decoration: none;
+color: gold;
+}
+
+.services, .about, .contact {
+padding: 120px 8%;
+}
+
+.service-band {
+border-bottom: 1px solid rgba(255,215,0,0.3);
+padding: 30px 0;
+}
